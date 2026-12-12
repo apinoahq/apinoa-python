@@ -6,6 +6,7 @@ from ..core.client_wrapper import AsyncClientWrapper, SyncClientWrapper
 from ..core.request_options import RequestOptions
 from ..types.place_reviews_page_response import PlaceReviewsPageResponse
 from ..types.places_page_response import PlacesPageResponse
+from ..types.resolved_link_response import ResolvedLinkResponse
 from ..types.results_page_response import ResultsPageResponse
 from ..types.serp_place_response import SerpPlaceResponse
 from ..types.suggestions_response import SuggestionsResponse
@@ -351,6 +352,37 @@ class GoogleClient:
         _response = self._raw_client.reviews(
             place=place, url=url, sort=sort, lang=lang, request_options=request_options
         )
+        return _response.data
+
+    def goto(self, *, url: str, request_options: typing.Optional[RequestOptions] = None) -> ResolvedLinkResponse:
+        """
+        Returns `ResolvedLink` in `data`. Costs 0 units. Reference: https://apinoa.com/docs/api-reference/google/goto
+
+        Parameters
+        ----------
+        url : str
+            A result's `url` that is still a Google link (`https://www.google.com/goto?url=…`), as a search, an AI Overview or AI Mode returned it.
+
+        request_options : typing.Optional[RequestOptions]
+            Request-specific configuration.
+
+        Returns
+        -------
+        ResolvedLinkResponse
+            `ResolvedLink`
+
+        Examples
+        --------
+        from apinoa import Apinoa
+
+        client = Apinoa(
+            api_key="YOUR_API_KEY",
+        )
+        client.google.goto(
+            url="url",
+        )
+        """
+        _response = self._raw_client.goto(url=url, request_options=request_options)
         return _response.data
 
 
@@ -725,4 +757,43 @@ class AsyncGoogleClient:
         _response = await self._raw_client.reviews(
             place=place, url=url, sort=sort, lang=lang, request_options=request_options
         )
+        return _response.data
+
+    async def goto(self, *, url: str, request_options: typing.Optional[RequestOptions] = None) -> ResolvedLinkResponse:
+        """
+        Returns `ResolvedLink` in `data`. Costs 0 units. Reference: https://apinoa.com/docs/api-reference/google/goto
+
+        Parameters
+        ----------
+        url : str
+            A result's `url` that is still a Google link (`https://www.google.com/goto?url=…`), as a search, an AI Overview or AI Mode returned it.
+
+        request_options : typing.Optional[RequestOptions]
+            Request-specific configuration.
+
+        Returns
+        -------
+        ResolvedLinkResponse
+            `ResolvedLink`
+
+        Examples
+        --------
+        import asyncio
+
+        from apinoa import AsyncApinoa
+
+        client = AsyncApinoa(
+            api_key="YOUR_API_KEY",
+        )
+
+
+        async def main() -> None:
+            await client.google.goto(
+                url="url",
+            )
+
+
+        asyncio.run(main())
+        """
+        _response = await self._raw_client.goto(url=url, request_options=request_options)
         return _response.data

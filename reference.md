@@ -3686,6 +3686,79 @@ client.google.reviews()
 </dl>
 </details>
 
+<details><summary><code>client.google.<a href="src/apinoa/google/client.py">goto</a>(...) -> ResolvedLinkResponse</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Returns `ResolvedLink` in `data`. Costs 0 units. Reference: https://apinoa.com/docs/api-reference/google/goto
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```python
+from apinoa import Apinoa
+from apinoa.environment import ApinoaEnvironment
+
+client = Apinoa(
+    api_key="<value>",
+    environment=ApinoaEnvironment.DEFAULT,
+)
+
+client.google.goto(
+    url="url",
+)
+
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**url:** `str` — A result's `url` that is still a Google link (`https://www.google.com/goto?url=…`), as a search, an AI Overview or AI Mode returned it.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**request_options:** `typing.Optional[RequestOptions]` — Request-specific configuration.
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
 ## GoogleAds
 <details><summary><code>client.google_ads.<a href="src/apinoa/google_ads/client.py">advertisers</a>(...) -> AdvertiserPageResponse</code></summary>
 <dl>
@@ -12963,7 +13036,7 @@ client.xiaohongshu.posts()
 <dl>
 <dd>
 
-**username:** `typing.Optional[str]` — Not served: the profile page lists a creator's posts without their ids. Ask `profile`, whose `ext.posts` lists them.
+**username:** `typing.Optional[str]` — Not served: the profile page lists a creator's posts without their ids. Ask `profile`, whose `ext.posts` gives each one's title, date, likes and cover.
     
 </dd>
 </dl>

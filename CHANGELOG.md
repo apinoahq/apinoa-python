@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.34
+
+Follows the API as of 2026-12-12:
+
+- New operations: `GET /v1/google/goto`.
+- New type `ResolvedLink`.
+- New type `ResolvedLinkResponse`.
+
 ## 0.1.33
 
 Follows the API as of 2026-11-26:

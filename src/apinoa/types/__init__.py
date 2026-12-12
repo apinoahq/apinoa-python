@@ -220,6 +220,9 @@ if typing.TYPE_CHECKING:
     from .related_item import RelatedItem
     from .related_queries import RelatedQueries
     from .related_topics import RelatedTopics
+    from .resolved_link import ResolvedLink
+    from .resolved_link_engine import ResolvedLinkEngine
+    from .resolved_link_response import ResolvedLinkResponse
     from .result import Result
     from .result_sitelinks_item import ResultSitelinksItem
     from .results_page import ResultsPage
@@ -550,6 +553,9 @@ _dynamic_imports: typing.Dict[str, str] = {
     "RelatedItem": ".related_item",
     "RelatedQueries": ".related_queries",
     "RelatedTopics": ".related_topics",
+    "ResolvedLink": ".resolved_link",
+    "ResolvedLinkEngine": ".resolved_link_engine",
+    "ResolvedLinkResponse": ".resolved_link_response",
     "Result": ".result",
     "ResultSitelinksItem": ".result_sitelinks_item",
     "ResultsPage": ".results_page",
@@ -904,6 +910,9 @@ __all__ = [
     "RelatedItem",
     "RelatedQueries",
     "RelatedTopics",
+    "ResolvedLink",
+    "ResolvedLinkEngine",
+    "ResolvedLinkResponse",
     "Result",
     "ResultSitelinksItem",
     "ResultsPage",

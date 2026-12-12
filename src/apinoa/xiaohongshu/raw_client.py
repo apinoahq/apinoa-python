@@ -351,7 +351,7 @@ class RawXiaohongshuClient:
         Parameters
         ----------
         username : typing.Optional[str]
-            Not served: the profile page lists a creator's posts without their ids. Ask `profile`, whose `ext.posts` lists them.
+            Not served: the profile page lists a creator's posts without their ids. Ask `profile`, whose `ext.posts` gives each one's title, date, likes and cover.
 
         request_options : typing.Optional[RequestOptions]
             Request-specific configuration.
@@ -824,7 +824,7 @@ class AsyncRawXiaohongshuClient:
         Parameters
         ----------
         username : typing.Optional[str]
-            Not served: the profile page lists a creator's posts without their ids. Ask `profile`, whose `ext.posts` lists them.
+            Not served: the profile page lists a creator's posts without their ids. Ask `profile`, whose `ext.posts` gives each one's title, date, likes and cover.
 
         request_options : typing.Optional[RequestOptions]
             Request-specific configuration.

@@ -4842,7 +4842,7 @@ client.google_shopping.search()
 <dl>
 <dd>
 
-**region:** `typing.Optional[SearchGoogleShoppingRequestRegion]` — The market, ISO 3166-1 alpha-2: US (default), GB, CA, AU. Sets the shops, prices and currency.
+**region:** `typing.Optional[SearchGoogleShoppingRequestRegion]` — The market, ISO 3166-1 alpha-2: US (default), GB, CA, AU, BR, DE, FR, JP, ES. Sets the shops, prices and currency.
     
 </dd>
 </dl>
@@ -4961,7 +4961,7 @@ client.google_shopping.product()
 <dl>
 <dd>
 
-**region:** `typing.Optional[ProductGoogleShoppingRequestRegion]` — The market, ISO 3166-1 alpha-2: US (default), GB, CA, AU. Sets the shops, prices and currency.
+**region:** `typing.Optional[ProductGoogleShoppingRequestRegion]` — The market, ISO 3166-1 alpha-2: US (default), GB, CA, AU, BR, DE, FR, JP, ES. Sets the shops, prices and currency.
     
 </dd>
 </dl>

@@ -2,4 +2,6 @@
 
 import typing
 
-SearchGoogleShoppingRequestRegion = typing.Union[typing.Literal["US", "GB", "CA", "AU"], typing.Any]
+SearchGoogleShoppingRequestRegion = typing.Union[
+    typing.Literal["US", "GB", "CA", "AU", "BR", "DE", "FR", "JP", "ES"], typing.Any
+]

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.36
+
+Follows the API as of 2026-12-16:
+
+- Google Shopping `search` and `product` take five more regions: `BR`, `DE`, `FR`, `JP` and `ES`.
+
 ## 0.1.35
 
 Follows the API as of 2026-12-16:

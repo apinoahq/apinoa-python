@@ -62,7 +62,7 @@ class GoogleShoppingClient:
             `facets` — the filter rail Google shows beside the results, on the same page (no extra request).
 
         region : typing.Optional[SearchGoogleShoppingRequestRegion]
-            The market, ISO 3166-1 alpha-2: US (default), GB, CA, AU. Sets the shops, prices and currency.
+            The market, ISO 3166-1 alpha-2: US (default), GB, CA, AU, BR, DE, FR, JP, ES. Sets the shops, prices and currency.
 
         near : typing.Optional[str]
             Shop as if from this place: a city, region or US state ("Austin, Texas", "Austin, TX", "Texas"), or Google's canonical location name. It must be in the market asked (`region`). A name that matches more than one place is refused with the candidates.
@@ -130,7 +130,7 @@ class GoogleShoppingClient:
             `offers` · `offers:5` · `offers:all` — every merchant selling the product, 10 per request after the 3 the page shows. Depth counts requests and each is charged; `all` walks to the end, capped at 20.
 
         region : typing.Optional[ProductGoogleShoppingRequestRegion]
-            The market, ISO 3166-1 alpha-2: US (default), GB, CA, AU. Sets the shops, prices and currency.
+            The market, ISO 3166-1 alpha-2: US (default), GB, CA, AU, BR, DE, FR, JP, ES. Sets the shops, prices and currency.
 
         near : typing.Optional[str]
             Shop as if from this place: a city, region or US state ("Austin, Texas", "Austin, TX", "Texas"), or Google's canonical location name. It must be in the market asked (`region`). A name that matches more than one place is refused with the candidates.
@@ -253,7 +253,7 @@ class AsyncGoogleShoppingClient:
             `facets` — the filter rail Google shows beside the results, on the same page (no extra request).
 
         region : typing.Optional[SearchGoogleShoppingRequestRegion]
-            The market, ISO 3166-1 alpha-2: US (default), GB, CA, AU. Sets the shops, prices and currency.
+            The market, ISO 3166-1 alpha-2: US (default), GB, CA, AU, BR, DE, FR, JP, ES. Sets the shops, prices and currency.
 
         near : typing.Optional[str]
             Shop as if from this place: a city, region or US state ("Austin, Texas", "Austin, TX", "Texas"), or Google's canonical location name. It must be in the market asked (`region`). A name that matches more than one place is refused with the candidates.
@@ -329,7 +329,7 @@ class AsyncGoogleShoppingClient:
             `offers` · `offers:5` · `offers:all` — every merchant selling the product, 10 per request after the 3 the page shows. Depth counts requests and each is charged; `all` walks to the end, capped at 20.
 
         region : typing.Optional[ProductGoogleShoppingRequestRegion]
-            The market, ISO 3166-1 alpha-2: US (default), GB, CA, AU. Sets the shops, prices and currency.
+            The market, ISO 3166-1 alpha-2: US (default), GB, CA, AU, BR, DE, FR, JP, ES. Sets the shops, prices and currency.
 
         near : typing.Optional[str]
             Shop as if from this place: a city, region or US state ("Austin, Texas", "Austin, TX", "Texas"), or Google's canonical location name. It must be in the market asked (`region`). A name that matches more than one place is refused with the candidates.

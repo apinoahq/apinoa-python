@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.35
+
+Follows the API as of 2026-12-16:
+
+- `reader.page` takes `format`, for callers used to a `format` parameter: `markdown` is always returned, and any other value works like `include` with it.
+- Google `search`, `suggestions` and `places` and Bing `search` and `suggestions` take five more countries: `BR`, `ES`, `MX`, `IN` and `NL`.
+
 ## 0.1.34
 
 Follows the API as of 2026-12-12:

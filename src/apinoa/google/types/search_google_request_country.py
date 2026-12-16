@@ -3,5 +3,5 @@
 import typing
 
 SearchGoogleRequestCountry = typing.Union[
-    typing.Literal["US", "GB", "CA", "AU", "DE", "FR", "IT", "AT", "JP", "KR"], typing.Any
+    typing.Literal["US", "GB", "CA", "AU", "DE", "FR", "IT", "AT", "JP", "KR", "BR", "ES", "MX", "IN", "NL"], typing.Any
 ]

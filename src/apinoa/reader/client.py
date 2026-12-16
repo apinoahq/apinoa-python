@@ -30,6 +30,7 @@ class ReaderClient:
         url: str,
         include: typing.Optional[typing.Union[str, typing.Sequence[str]]] = None,
         max_chars: typing.Optional[int] = None,
+        format: typing.Optional[typing.Union[str, typing.Sequence[str]]] = None,
         country: typing.Optional[PageReaderRequestCountry] = None,
         request_options: typing.Optional[RequestOptions] = None,
     ) -> ReaderPageResponse:
@@ -46,6 +47,9 @@ class ReaderClient:
 
         max_chars : typing.Optional[int]
             Cut `markdown` (and `text`) to at most this many characters, at a paragraph break where one is near; `truncated` is then true.
+
+        format : typing.Optional[typing.Union[str, typing.Sequence[str]]]
+            What to return, comma-separated, for callers used to a `format` parameter: `markdown` is always returned; any other value is the same as `include` with it.
 
         country : typing.Optional[PageReaderRequestCountry]
             Where the page is read from.
@@ -70,7 +74,12 @@ class ReaderClient:
         )
         """
         _response = self._raw_client.page(
-            url=url, include=include, max_chars=max_chars, country=country, request_options=request_options
+            url=url,
+            include=include,
+            max_chars=max_chars,
+            format=format,
+            country=country,
+            request_options=request_options,
         )
         return _response.data
 
@@ -96,6 +105,7 @@ class AsyncReaderClient:
         url: str,
         include: typing.Optional[typing.Union[str, typing.Sequence[str]]] = None,
         max_chars: typing.Optional[int] = None,
+        format: typing.Optional[typing.Union[str, typing.Sequence[str]]] = None,
         country: typing.Optional[PageReaderRequestCountry] = None,
         request_options: typing.Optional[RequestOptions] = None,
     ) -> ReaderPageResponse:
@@ -112,6 +122,9 @@ class AsyncReaderClient:
 
         max_chars : typing.Optional[int]
             Cut `markdown` (and `text`) to at most this many characters, at a paragraph break where one is near; `truncated` is then true.
+
+        format : typing.Optional[typing.Union[str, typing.Sequence[str]]]
+            What to return, comma-separated, for callers used to a `format` parameter: `markdown` is always returned; any other value is the same as `include` with it.
 
         country : typing.Optional[PageReaderRequestCountry]
             Where the page is read from.
@@ -144,6 +157,11 @@ class AsyncReaderClient:
         asyncio.run(main())
         """
         _response = await self._raw_client.page(
-            url=url, include=include, max_chars=max_chars, country=country, request_options=request_options
+            url=url,
+            include=include,
+            max_chars=max_chars,
+            format=format,
+            country=country,
+            request_options=request_options,
         )
         return _response.data

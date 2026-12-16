@@ -7872,6 +7872,14 @@ client.reader.page(
 <dl>
 <dd>
 
+**format:** `typing.Optional[typing.Union[str, typing.Sequence[str]]]` — What to return, comma-separated, for callers used to a `format` parameter: `markdown` is always returned; any other value is the same as `include` with it.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
 **country:** `typing.Optional[PageReaderRequestCountry]` — Where the page is read from.
     
 </dd>

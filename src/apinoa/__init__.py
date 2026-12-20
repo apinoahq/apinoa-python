@@ -492,11 +492,7 @@ if typing.TYPE_CHECKING:
         TrendingGoogleTrendsRequestInclude,
         TrendingGoogleTrendsRequestWindow,
     )
-    from .image_translate import (
-        OcrImageTranslateRequestSourceLanguage,
-        TranslateImageTranslateRequestFontWeight,
-        TranslateImageTranslateRequestSourceLanguage,
-    )
+    from .image_translate import TranslateImageTranslateRequestFontWeight, TranslateImageTranslateRequestSourceLanguage
     from .instagram import CommentsInstagramRequestSort, GroupsInstagramRequestType, PostsInstagramRequestType
     from .linkedin import JobsLinkedinRequestPostedWithin
     from .linkedin_ads import AdsLinkedinAdsRequestDateOption, AdsLinkedinAdsRequestSort
@@ -849,7 +845,6 @@ _dynamic_imports: typing.Dict[str, str] = {
     "Money": ".types",
     "NotFoundError": ".errors",
     "NotImplementedError": ".errors",
-    "OcrImageTranslateRequestSourceLanguage": ".image_translate",
     "OcrResult": ".types",
     "OcrResultResponse": ".types",
     "Offer": ".types",
@@ -1449,7 +1444,6 @@ __all__ = [
     "Money",
     "NotFoundError",
     "NotImplementedError",
-    "OcrImageTranslateRequestSourceLanguage",
     "OcrResult",
     "OcrResultResponse",
     "Offer",

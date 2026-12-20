@@ -6,13 +6,8 @@ import typing
 from importlib import import_module
 
 if typing.TYPE_CHECKING:
-    from .types import (
-        OcrImageTranslateRequestSourceLanguage,
-        TranslateImageTranslateRequestFontWeight,
-        TranslateImageTranslateRequestSourceLanguage,
-    )
+    from .types import TranslateImageTranslateRequestFontWeight, TranslateImageTranslateRequestSourceLanguage
 _dynamic_imports: typing.Dict[str, str] = {
-    "OcrImageTranslateRequestSourceLanguage": ".types",
     "TranslateImageTranslateRequestFontWeight": ".types",
     "TranslateImageTranslateRequestSourceLanguage": ".types",
 }
@@ -39,8 +34,4 @@ def __dir__():
     return sorted(lazy_attrs)
 
 
-__all__ = [
-    "OcrImageTranslateRequestSourceLanguage",
-    "TranslateImageTranslateRequestFontWeight",
-    "TranslateImageTranslateRequestSourceLanguage",
-]
+__all__ = ["TranslateImageTranslateRequestFontWeight", "TranslateImageTranslateRequestSourceLanguage"]

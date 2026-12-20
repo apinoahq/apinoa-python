@@ -4,10 +4,8 @@ import typing
 
 from ..core.client_wrapper import AsyncClientWrapper, SyncClientWrapper
 from ..core.request_options import RequestOptions
-from ..types.ocr_result_response import OcrResultResponse
 from ..types.supported_fonts_response import SupportedFontsResponse
 from .raw_client import AsyncRawImageTranslateClient, RawImageTranslateClient
-from .types.ocr_image_translate_request_source_language import OcrImageTranslateRequestSourceLanguage
 from .types.translate_image_translate_request_font_weight import TranslateImageTranslateRequestFontWeight
 from .types.translate_image_translate_request_source_language import TranslateImageTranslateRequestSourceLanguage
 
@@ -81,36 +79,6 @@ class ImageTranslateClient:
             request_options=request_options,
         ) as r:
             yield from r.data
-
-    def ocr(
-        self,
-        *,
-        source_language: OcrImageTranslateRequestSourceLanguage,
-        request: typing.Union[bytes, typing.Iterator[bytes], typing.AsyncIterator[bytes]],
-        request_options: typing.Optional[RequestOptions] = None,
-    ) -> OcrResultResponse:
-        """
-        The OCR API's old address: the same call as POST /v1/ocr, at the same price. Use POST /v1/ocr. Reference: https://apinoa.com/docs/api-reference/ocr
-
-        Parameters
-        ----------
-        source_language : OcrImageTranslateRequestSourceLanguage
-            The text's language: ch, zh, zh-CN, zh-TW, chinese_cht, ja, japan, en, or auto.
-
-        request : typing.Union[bytes, typing.Iterator[bytes], typing.AsyncIterator[bytes]]
-
-        request_options : typing.Optional[RequestOptions]
-            Request-specific configuration.
-
-        Returns
-        -------
-        OcrResultResponse
-            The regions.
-        """
-        _response = self._raw_client.ocr(
-            source_language=source_language, request=request, request_options=request_options
-        )
-        return _response.data
 
     def supported_fonts(self, *, request_options: typing.Optional[RequestOptions] = None) -> SupportedFontsResponse:
         """
@@ -206,36 +174,6 @@ class AsyncImageTranslateClient:
         ) as r:
             async for _chunk in r.data:
                 yield _chunk
-
-    async def ocr(
-        self,
-        *,
-        source_language: OcrImageTranslateRequestSourceLanguage,
-        request: typing.Union[bytes, typing.Iterator[bytes], typing.AsyncIterator[bytes]],
-        request_options: typing.Optional[RequestOptions] = None,
-    ) -> OcrResultResponse:
-        """
-        The OCR API's old address: the same call as POST /v1/ocr, at the same price. Use POST /v1/ocr. Reference: https://apinoa.com/docs/api-reference/ocr
-
-        Parameters
-        ----------
-        source_language : OcrImageTranslateRequestSourceLanguage
-            The text's language: ch, zh, zh-CN, zh-TW, chinese_cht, ja, japan, en, or auto.
-
-        request : typing.Union[bytes, typing.Iterator[bytes], typing.AsyncIterator[bytes]]
-
-        request_options : typing.Optional[RequestOptions]
-            Request-specific configuration.
-
-        Returns
-        -------
-        OcrResultResponse
-            The regions.
-        """
-        _response = await self._raw_client.ocr(
-            source_language=source_language, request=request, request_options=request_options
-        )
-        return _response.data
 
     async def supported_fonts(
         self, *, request_options: typing.Optional[RequestOptions] = None

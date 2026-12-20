@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.37
+
+Follows the API as of 2026-12-20:
+
+- `image_translate.ocr()` is gone: use `ocr.read(request=image, language=...)`, the same read at the same price. `language` is what `source_language` was: `auto`, `zh-CN`, `zh-TW`, `ja` or `en`. Earlier versions of this package keep working.
+
 ## 0.1.36
 
 Follows the API as of 2026-12-16:
